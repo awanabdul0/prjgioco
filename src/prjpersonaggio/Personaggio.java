@@ -8,9 +8,8 @@ package prjpersonaggio;
  *
  * @author abdul.awan
  */
-public class Personaggio {
-  
 
+public class Personaggio {
     private String nome;
     private int[]pos;
     private int atk;
@@ -31,10 +30,12 @@ public class Personaggio {
         return atk;
     }
 
-    public void setHp(int hp) {
-        this.hp = hp;
+    public void setAtk(int atk) {
+        this.atk = atk;
     }
-    
+
+
+
     public Personaggio(String nome, int[] pos, int atk, int def, int hp, int maxHp, double range) {
         this.nome = nome;
         this.pos = pos;
@@ -67,12 +68,22 @@ public class Personaggio {
         return isVivo();
     }
 
+    public void setHp(int hp) {
+        this.hp = hp;
+    }
+
+    public int getMaxHp() {
+        return maxHp;
+    }
+
+    public void setDef(int def) {
+        this.def = def;
+    }
+
     @Override
     public String toString() {
         return "Personaggio{" + "nome=" + nome + ", pos=" + pos[0] +";"+pos[1]+ ", atk=" + atk + ", def=" + def + ", hp=" + hp + ", maxHp=" + maxHp + ", range=" + range + '}';
     }
-    
-    
+
+
 }
-
-

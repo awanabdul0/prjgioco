@@ -37,6 +37,7 @@ public class Mago extends Personaggio{
        
        
    }
+   
 
     @Override
     public String toString() {
